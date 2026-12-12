@@ -8,6 +8,8 @@ relatedProducts: ["B0BYSB66S5", "B07D9BZQDX", "B07BYMF61P", "B0G8KLZ7JF"]
 
 **#かわロボアドカレ26** #回路 #AI #試作
 
+この記事は「[かわロボAdventカレンダー2026ベテラン](https://adventar.org/calendars/12837)」「[#かわロボアドカレ26](https://sin1.studio/blog/2026-11-01-kawarobo-advent-calendar-2026/)」の記事です。
+
 レパード（私のかわロボ機体）の制御基板を、Claude Code（AIのプログラミング支援ツール）に設計してもらい、手持ちのCNCで削って作りました。末尾に作り方も載せてます。
 
 ![切削した基板に Stamp-S3Bat を載せたところ](/img/blog/pcb-mill-assembled.webp)

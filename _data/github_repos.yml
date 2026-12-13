@@ -111,3 +111,11 @@
   tags:
   - Python
   updated_at: '2026-10-31'
+- title: pusher
+  url: https://github.com/sin1n24/pusher
+  github_url: https://github.com/sin1n24/pusher
+  image: https://opengraph.githubassets.com/1/sin1n24/pusher
+  description: PHYSICAL PUSHER — 物理コインプッシャー（鍵盤プッシャー）
+  tags:
+  - JavaScript
+  updated_at: '2026-12-12'

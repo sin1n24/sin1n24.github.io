@@ -3,6 +3,7 @@ title: "Lenovo「ThinkPad X1 Carbon Gen 14 Aura Edition」お借りしました�
 date: 2026-12-16
 categories: ["ガジェット"]
 image: "/img/blog/thinkpad-x1-carbon-gen14.webp"
+relatedProducts: ["B0CXNY69DC", "B0DCVLVWHL", "B0BCK3V2X6"]
 ---
 
 このたび、Lenovo様より最新モデルのノートPC「ThinkPad X1 Carbon Gen 14 Aura Edition」をお借りする機会をいただきました。

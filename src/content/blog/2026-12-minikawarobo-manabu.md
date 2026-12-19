@@ -9,7 +9,7 @@ relatedProducts: ["SS-11122", "SS-9521", "B0CXNY69DC", "B0C7KYYF5S", "B0CP36Z828
 
 **#かわロボアドカレ26** #ミニかわロボ #部活 #教育 #試作
 
-![画像](https://sin1.studio/img/blog/2026-12-minikawarobo-manabu-1797526962848-1.jpg)
+![ミニかわロボで学ぶ、試行錯誤の回し方](https://sin1.studio/img/blog/2026-12-minikawarobo-manabu-2.jpg)
 
 この記事は「[かわロボAdventカレンダー2026何でもアリ](https://adventar.org/calendars/12839)」「[#かわロボアドカレ26](https://sin1.studio/blog/2026-11-01-kawarobo-advent-calendar-2026/)」の18日目の記事です。
 

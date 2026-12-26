@@ -2,6 +2,7 @@
 title: "かわロボアドカレ26の総括と賞品について"
 date: 2026-12-25
 categories: ["かわロボ", "ミニかわロボ", "お知らせ"]
+relatedProducts: ["SS-11122", "SS-9521", "4800713463", "B0H1M3D1BX", "B0CRYJBKQQ"]
 ---
 
 ![冬の夜の工作机で、開いたノートの機構スケッチが光の線になってつながり、その先で脚式の対戦ロボットが動き出すイラスト](/img/blog/kawarobo-advent-calendar-2026.webp)

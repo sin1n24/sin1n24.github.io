@@ -47,6 +47,16 @@
   description: "BambuLab運営の3Dモデル共有サイトで3Dデータを公開中。ライセンス販売はご相談を。"
   tags: ["3D Print", "BambuLab", "MakerWorld"]
 
+- title: "電子部品の3Dデータ"
+  category: hardware
+  url: "https://sin1.studio/electronic-parts-3d/"
+  url_label: "カタログを見る"
+  official_url: "https://github.com/sin1n24/electronic-parts-3d"
+  official_label: "GitHub"
+  image: "/img/17_ElectronicParts3D.jpg"
+  description: "秋月電子で買える部品を中心に216種。ケースや治具の設計に使えるSTEP・STLを無料で配布。データシートなどから作成（実物は未測定）。"
+  tags: ["STEP", "STL", "3D Print", "CC BY 4.0"]
+
 - title: "Links"
   category: software
   url: "/blog/2025-12-15-222244/"

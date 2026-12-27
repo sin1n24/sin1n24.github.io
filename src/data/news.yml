@@ -1,4 +1,8 @@
 # 新着情報（index.mdの箇条書きから切り出し。新しい順）
+- date: "2026-12-28"
+  display: "26/12/28"
+  html: '電子部品216種の3Dデータ（STEP・STL）を<a href="https://github.com/sin1n24/electronic-parts-3d" target="_blank" rel="noopener noreferrer">GitHub</a>で公開しました！ブラウザで3Dのまま回して探せる<a href="https://sin1.studio/electronic-parts-3d/">カタログページ</a>もあります。'
+
 - date: "2026-12-05"
   display: "26/12/05"
   html: 'ヒーローズ・リーグ2026にて、VR遠隔操縦システム「<a href="https://protopedia.net/prototype/10071" target="_blank" rel="noopener noreferrer">CABTO（兜）</a>」が日本Androidの会様より「Let''s Play Android賞」を頂きました！詳細は<a href="https://x.com/sin1west/status/2129219540924219875" target="_blank" rel="noopener noreferrer">こちら</a>から。'

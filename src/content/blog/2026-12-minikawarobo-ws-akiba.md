@@ -7,7 +7,7 @@ image: "/img/blog/minikawarobo-ws-2026-12-20.webp"
 
 #### [ミニかわロボの最新情報は公式サイト！](https://sin1.studio/MiniKawaRobo/)
 
-12/20（日）、秋葉原の[Akiba Robolabo Meetup](https://x.com/AkibaMeetup)（ARM）さんで、**ミニかわロボの組立体験ワークショップ**を開催しました！ご参加頂いた皆様、会場とサポートをご提供頂いたARMの皆様、ありがとうございました。
+12/20（日）、秋葉原の[Akiba Robolabo Meetup](https://x.com/AkibaMeetup)（ARM）さんで、**[ミニかわロボの組立体験ワークショップ](https://minikawa-robot.connpass.com/event/409776/)**を開催しました！ご参加頂いた皆様、会場とサポートをご提供頂いたARMの皆様、ありがとうございました。
 
 ![ワークショップの様子](/img/blog/minikawarobo-ws-2026-12-20.webp)
 
@@ -29,7 +29,7 @@ image: "/img/blog/minikawarobo-ws-2026-12-20.webp"
 
 ![リングの上でロボを組み立て](/img/blog/minikawarobo-ws-2026-12-20-1.webp)
 
-操縦もすぐに覚えて、最後のミニ対戦では私のロボと**互角以上に戦って**いました。
+操縦もすぐに覚えて、最後のミニ対戦では私のロボと**互角以上に戦って**いました。操縦アプリは、UGOKU Labさんの「[UGOKU Pad](https://github.com/UGOKU-Lab/UGOKU-Pad_Arduino)」を使わせて頂きました。スマホからBluetoothでロボを動かせるアプリです。
 
 ![スマホで操縦してミニ対戦](/img/blog/minikawarobo-ws-2026-12-20-2.webp)
 

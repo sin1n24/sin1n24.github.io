@@ -67,11 +67,11 @@
   url: https://sin1.studio/electronic-parts-3d/
   github_url: https://github.com/sin1n24/electronic-parts-3d
   image: https://opengraph.githubassets.com/1/sin1n24/electronic-parts-3d
-  description: 電子部品 216種の3Dデータ (STEP / STL)。Free 3D models of electronic parts, drawn
-    from datasheets. Unofficial. CC BY 4.0
+  description: 電子部品 合計303種の3Dデータ (STEP / STL、うちM5Stack公式データ64種)。Free 3D models of
+    electronic parts, drawn from datasheets. Unofficial. CC BY 4.0 (M5Stack/ is MIT)
   tags:
   - HTML
-  updated_at: '2026-12-27'
+  updated_at: '2026-12-28'
 - title: gas-stock-logger
   url: https://github.com/sin1n24/gas-stock-logger
   github_url: https://github.com/sin1n24/gas-stock-logger

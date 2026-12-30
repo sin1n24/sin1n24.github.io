@@ -53,8 +53,9 @@
   url_label: "カタログ"
   official_url: "https://github.com/sin1n24/electronic-parts-3d"
   official_label: "GitHub"
+  blog_url: "/blog/2026-12-28-electronic-parts-3d/"
   image: "/img/17_ElectronicParts3D.jpg"
-  description: "秋月電子で買える部品を中心に216種。STEP・STLを無料で配布。"
+  description: "秋月電子で買える部品や各社の公式データなど、合計435種。STEP・STL・色付き3MFを無料で配布。"
   tags: ["STEP", "STL", "3D Print", "CC BY 4.0"]
 
 - title: "Links"

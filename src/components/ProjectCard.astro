@@ -12,6 +12,7 @@ interface Props {
   official_url?: string;
   official_label?: string;
   url_label?: string;
+  blog_url?: string;
 }
 
 const {
@@ -25,6 +26,7 @@ const {
   official_url,
   official_label,
   url_label,
+  blog_url,
 } = Astro.props;
 
 // ローカル画像(/img/...)はビルド時にWebPも生成済みなのでpictureで出し分ける。
@@ -66,6 +68,9 @@ const isExternal = /^https?:\/\//.test(url);
       )}
       {official_url && (
         <a class="btn btn-primary" href={official_url} target="_blank" rel="noopener noreferrer">{official_label ?? '公式サイト'}</a>
+      )}
+      {blog_url && (
+        <a class="btn" href={blog_url}>ブログ記事</a>
       )}
       {shop_url && (
         <a class="btn btn-primary" href={shop_url} target="_blank" rel="noopener noreferrer">販売サイト</a>
